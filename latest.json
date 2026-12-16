@@ -1,0 +1,11 @@
+{
+  "version": "2.2.0",
+  "buildDate": "2026-12-17",
+  "assetName": "CubeData-Setup-2.2.0.exe",
+  "assetSize": 199661568,
+  "sha256": "71bfe4bac291a9e13596bffbb41ee2b0561ff3cfa0c45766124a7f297f595a3f",
+  "downloadUrl": "https://github.com/sanwu8687/cubedata-releases/releases/download/v2.2.0/CubeData-Setup-2.2.0.exe",
+  "fallbackUrl": "https://ghfast.top/https://github.com/sanwu8687/cubedata-releases/releases/download/v2.2.0/CubeData-Setup-2.2.0.exe",
+  "htmlUrl": "https://github.com/sanwu8687/cubedata-releases/releases/tag/v2.2.0",
+  "notes": "Cube Data v2.2.0 首个 Windows 桌面正式安装版：内置 FFmpeg 8.1 与 yt-dlp，支持拉片室项目重命名/删除、长片分段精拉、GitHub 一键检查与安装更新，以及独立 GitHub 插件市场。"
+}
